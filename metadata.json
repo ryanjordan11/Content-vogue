@@ -1,0 +1,6 @@
+{
+  "name": "VogueVault",
+  "description": "HIPAA-compliant, end-to-end encrypted digital asset vault and monetization platform for luxury creators and wellness concierges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
